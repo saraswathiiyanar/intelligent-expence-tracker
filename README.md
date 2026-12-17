@@ -78,6 +78,12 @@ Enter Amount: 250
 ✅ Expense added successfully!
 
 ---
+## Author
 
-👨‍💻 Author
 Saraswathi I
+
+B.Tech Information Technology Student
+
+GitHub: https://github.com/saraswathiiyanar
+
+LinkedIn: https://www.linkedin.com/in/saraswathi-i-956843359
