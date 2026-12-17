@@ -76,7 +76,7 @@ Enter Expense Name: Food
 Enter Amount: 250
 
 ✅ Expense added successfully!
-
+```
 ---
 ## Author
 
