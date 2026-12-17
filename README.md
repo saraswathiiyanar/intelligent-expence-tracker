@@ -57,7 +57,7 @@ An intelligent web-based expense tracking application built using **Python Flask
 ```bash
 pip install -r requirement.txt
 
-```bash
+bash
 python app.py
 
 📊 Sample Output
